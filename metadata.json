@@ -1,0 +1,6 @@
+{
+  "name": "Project PHASCOLAR",
+  "description": "An interactive, offline-capable executable book with live Python (Pyodide) and Zig/WebAssembly Web Worker runtimes, CodeMirror 6 editing, and IndexedDB progress backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
